@@ -86,6 +86,8 @@ It converts posts, menu pages, images, common shortcodes, and social links. It a
 
 al-folio and Chirpy come with a GitHub Actions workflow. For the other themes, `use_pages_workflow()` adds one. You choose the Pages source once, in the settings of the GitHub repository (the README says which one for each theme). After that, publishing is a `git push`.
 
+> **Note for al-folio sites (December 30, 2026).** The deploy workflow that comes with al-folio asks for Ruby 3.3.5, which GitHub's newest runners do not provide, so the first deploy stops at "Setup Ruby" ([al-folio issue #3706](https://github.com/alshedivat/al-folio/issues/3706){:target="_blank"}). Before your first push, open `.github/workflows/deploy.yml` in your site and change `ruby-version: "3.3.5"` to `ruby-version: "3.3"`. The next version of jekylldown will do this for you.
+
 And if you want your posts on R-Bloggers, there is a function for that too:
 
 ```{r, eval=FALSE}
