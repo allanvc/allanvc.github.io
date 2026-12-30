@@ -30,6 +30,6 @@ The K-State campus is a set of limestone buildings from the late 19th and early 
 </div>
 <center><em>Left: spring on campus, April 2021. Right: in front of Dickens Hall, home of the Department of Statistics, where I would spend most of the next four years.</em></center>
 
-I am looking forward to the next years of research and teaching here. Go Cats!
+I am looking forward to the years of research and teaching ahead. Go Cats!
 
 * Department of Statistics, Kansas State University: [https://www.k-state.edu/stats/](https://www.k-state.edu/stats/){:target="_blank"}

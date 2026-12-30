@@ -42,24 +42,24 @@ Practice Apps:
 
 [1] Course: Data Analysis with R (II)  
 Level: Intermediate  
-Year: mar. 2018
+Year: March 2018
 
 |Topic|Length|
 |-----|------|
 |[Review + functions](https://allanvc.github.io/courses_FNDE/M2s1/)|39
 |[Loops](https://allanvc.github.io/courses_FNDE/M2s2/)|15
 |[Apply family](https://allanvc.github.io/courses_FNDE/M2s3/)|34
-|[Tidyverse intro + strings and REGEX manipulation with `stringr`](https://allanvc.github.io/courses_FNDE/M2s4/)|43
+|[Tidyverse intro + string and regex manipulation with `stringr`](https://allanvc.github.io/courses_FNDE/M2s4/)|43
 |[Dates with `lubridate`](https://allanvc.github.io/courses_FNDE/M2s5/)|15
 |[Data wrangling with `dplyr`](https://allanvc.github.io/courses_FNDE/M2s6/)|27
-|[Two table verbs with `dplyr`](https://allanvc.github.io/courses_FNDE/M2s7/)|18
-|[Accessing SQL databases with `dbplyr`](https://allanvc.github.io/courses_FNDE/M1s8/)|22
-|[Graphics with `ggplot2`](https://allanvc.github.io/courses_FNDE/M1s8/)|31
+|[Two-table verbs with `dplyr`](https://allanvc.github.io/courses_FNDE/M2s7/)|18
+|[Accessing SQL databases with `dbplyr`](https://allanvc.github.io/courses_FNDE/M2s8/)|22
+|[Graphics with `ggplot2`](https://allanvc.github.io/courses_FNDE/M2s9/)|31
 {: .table}
 
 [2] Course: Data Analysis with R (I)  
 Level: Introductory  
-Year: jan. 2018
+Year: January 2018
 
 |Topic|Length|
 |-----|------|

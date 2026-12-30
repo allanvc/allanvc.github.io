@@ -27,13 +27,13 @@ latest_posts:
 
 > "In God we trust, all others must bring data." (W. Edwards Deming)
 
-I'm an Instructor of Operations Management and Information Systems at the Coggin College of Business, [University of North Florida](https://www.unf.edu/coggin/), where I teach operations management and data analytics courses. I previously completed my Ph.D. in Statistics at [Kansas State University](https://www.k-state.edu/stats/). I'm largely interested in Bayesian modeling, computational statistics, reliability modelling, financial econometrics and their applications.
+I'm an Instructor of Operations Management and Information Systems at the Coggin College of Business, [University of North Florida](https://www.unf.edu/coggin/), where I teach operations management and data analytics courses. I hold a Ph.D. in Statistics from [Kansas State University](https://www.k-state.edu/stats/). My main interests are Bayesian modeling, computational statistics, reliability modeling, financial econometrics, and their applications.
 
-Prior to graduate school, I spent several years at Brazil's National Fund for Educational Development, Ministry of Education, where I founded and led the agency's first data science team, delivering fraud-detection and forecasting systems — including FisFa, credited with over US$50 million in savings to the Brazilian federal government. You can find more about my research interests and publications [here](/publications/) and [here](/software/). 
+Before my Ph.D., I spent several years at Brazil's National Fund for Educational Development (FNDE), Ministry of Education, where I founded and led the agency's first data science team. We delivered fraud-detection and forecasting systems, including FisFa, credited with over US$50 million in savings to the Brazilian federal government. You can find out more about my [publications](/publications/) and [software](/software/).
 
 <!-- I also hold a B.Sc. in Statistics from the University of Brasilia and an M.Sc. in Economic Development from Unicamp. -->
 
-I'm active in developing and contributing to open-source software. I created [mRpostman](https://allanvc.github.io/mRpostman), an IMAP client for R selected as one of the top 40 new CRAN packages of August 2019 by RStudio/Posit, and [emstreeR](https://cran.r-project.org/package=emstreeR), a package for fast computation and visualization of Euclidean minimum spanning trees. Most recently, I released [treeSS](https://github.com/allanvc/treeSS), the companion R package implementing the tree-spatial scan statistic methodology we introduced in Cançado et al. (2025). I am a reviewer for the [Journal of Open Source Software (JOSS)](https://joss.theoj.org/) and [rOpenSci](https://ropensci.org/).
+I also develop and contribute to open-source software. I created [mRpostman](https://allanvc.github.io/mRpostman), an IMAP client for R selected as one of the top 40 new CRAN packages of August 2019 by RStudio/Posit, and [emstreeR](https://cran.r-project.org/package=emstreeR), a package for fast computation and visualization of Euclidean minimum spanning trees. In 2026, I released [treeSS](https://github.com/allanvc/treeSS), the companion R package to the tree-spatial scan statistic we introduced in Cançado et al. (2025), and [jekylldown](https://cran.r-project.org/package=jekylldown), which creates and builds Jekyll websites, like this one, from within R. I am a reviewer for [The Journal of Alternative Investments](https://www.pm-research.com/content/iijaltinv), the [Journal of Open Source Software (JOSS)](https://joss.theoj.org/), and [rOpenSci](https://ropensci.org/).
 
 
 <!-- ## Main Publications
@@ -104,8 +104,9 @@ In descending chronological order:
 
 A few things on my desk right now:
 
-* Course preparations for Fall 2026 :  )
-* A Bayesian prior-posterior conflict framework to detecting false positives in cointegration tests (UNF/CCB Advancement Grant, 2026).
-* A methodology to explain and correct classification bias from event histories, with applications in healthcare management (UNF Societal Grant, 2026).
-* **treeSS**, my new [CRAN package](https://CRAN.R-project.org/package=treeSS) for spatial–hierarchical cluster detection.
-* **jekylldown**, my experimental R package (still in [GitHub](https://github.com/allanvc/jekylldown)), with which I created this Jekyll website from within R.
+* Course preparations for Spring 2027 :  )
+* **COBRA**, a new exact algorithm for Euclidean minimum spanning trees. The [preprint](https://arxiv.org/abs/2612.43633) is on arXiv, and a C/C++ library with R and Python interfaces is on the way.
+* A Bayesian sign-conflict diagnostic for filtering false positives in cointegration tests (UNF/CCB Advancement Grant, 2026).
+* Spatiotemporal patterns of chronic care delivery before and during the pandemic (UNF/CCB Societal Impact Grant, 2026).
+* A methodology to explain and correct classification bias in event histories, with applications in healthcare management.
+* A Touchard-based spatial scan statistic, which will become part of [treeSS](https://CRAN.R-project.org/package=treeSS).

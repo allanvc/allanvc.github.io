@@ -17,7 +17,7 @@ Allan Quadros
 
 > Department of Management - Coggin College of Business  
 > University of North Florida  
-> 1 UNF Dr, Building 42, Room 1110  
+> 1 UNF Dr, Building 42, Room 3153  
 > Jacksonville, FL 32224-7699  
 > United States
 

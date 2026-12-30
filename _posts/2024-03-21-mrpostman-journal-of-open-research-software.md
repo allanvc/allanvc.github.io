@@ -21,11 +21,11 @@ I am excited to announce the publication of my recent paper in the *Journal of O
 
 > Quadros, A. V. C. (2024). mRpostman: An IMAP Client for R. *Journal of Open Research Software*, 12(1). [https://doi.org/10.5334/jors.480](https://doi.org/10.5334/jors.480){:target="_blank"}
 
-I acknowledge my potential bias, but I believe mRpostman stands out for its user-friendly interface and implementation using an elegant object-oriented (OO) approach.
+I may be biased, but I believe mRpostman stands out for its user-friendly interface and its elegant object-oriented (OO) design.
 
 Here are some of the applications in which mRpostman can be particularly helpful:
 
-**Email content analysis.** With mRpostman, researchers and analysts can dive deep into email content to uncover trends, patterns, and themes. This capability is invaluable in organizational contexts, enabling a deeper understanding of communication flows, for example. The package is the first step for advanced text mining techniques for sentiment analysis, keyword discovery, and thematic exploration using email data.
+**Email content analysis.** With mRpostman, researchers and analysts can dive deep into email content to uncover trends, patterns, and themes. This capability is invaluable in organizational contexts, enabling a deeper understanding of communication flows, for example. The package is the first step toward text mining of email data, including sentiment analysis, keyword discovery, and thematic exploration.
 
 **Attachment analysis.** mRpostman simplifies the process of downloading and analyzing email attachments. Whether it is automating attachment fetching, extracting text from PDFs, scrutinizing images, or leveraging spreadsheet data in R for comprehensive statistical analysis, mRpostman provides the necessary functionality to expand the analysis beyond the email text.
 
